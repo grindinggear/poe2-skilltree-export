@@ -44964,7 +44964,7 @@
             ],
             "stats": [
                 "3% increased maximum Life",
-                "10% increased [StunThreshold|Stun Threshold] for each time you've been [HitDamage|Hit] by an Enemy [Recently], up to 100%"
+                "10% increased [StunThreshold|Stun Threshold] for each time you've been [Hit|Hit] by an Enemy [Recently], up to 100%"
             ],
             "group": 268,
             "orbit": 7,
@@ -45071,7 +45071,7 @@
                 "ConcentratedLiquidIsolation"
             ],
             "stats": [
-                "[HitDamage|Hits] have 15% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted"
+                "[Hit|Hits] have 15% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted"
             ],
             "group": 270,
             "orbit": 7,
@@ -69710,7 +69710,7 @@
             "isNotable": true,
             "ascendancyId": "Sorceress1",
             "stats": [
-                "[DamageTypes|All Damage] from [HitDamage|Hits] [Contributes|Contributes] to [Shock] Chance"
+                "[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance"
             ],
             "group": 547,
             "orbit": 5,
