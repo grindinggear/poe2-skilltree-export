@@ -32,9 +32,17 @@
                 "h": 241
             }
         },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryAttackPattern.png": {
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryAttackAreaofEffectPattern.png": {
             "frame": {
                 "x": 976,
+                "y": 0,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryAttackPattern.png": {
+            "frame": {
+                "x": 1220,
                 "y": 0,
                 "w": 244,
                 "h": 241
@@ -42,7 +50,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryAttributesPattern.png": {
             "frame": {
-                "x": 1220,
+                "x": 1464,
                 "y": 0,
                 "w": 244,
                 "h": 241
@@ -50,7 +58,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryAxePattern.png": {
             "frame": {
-                "x": 1464,
+                "x": 1708,
                 "y": 0,
                 "w": 244,
                 "h": 241
@@ -58,15 +66,15 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryBannerPattern.png": {
             "frame": {
-                "x": 1708,
-                "y": 0,
+                "x": 0,
+                "y": 241,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryBleedingPattern.png": {
             "frame": {
-                "x": 0,
+                "x": 244,
                 "y": 241,
                 "w": 244,
                 "h": 241
@@ -74,7 +82,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryBlindPattern.png": {
             "frame": {
-                "x": 244,
+                "x": 488,
                 "y": 241,
                 "w": 244,
                 "h": 241
@@ -82,7 +90,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryBlockPattern.png": {
             "frame": {
-                "x": 488,
+                "x": 732,
                 "y": 241,
                 "w": 244,
                 "h": 241
@@ -90,7 +98,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryBowPattern.png": {
             "frame": {
-                "x": 732,
+                "x": 976,
                 "y": 241,
                 "w": 244,
                 "h": 241
@@ -98,7 +106,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryBucklersPattern.png": {
             "frame": {
-                "x": 976,
+                "x": 1220,
                 "y": 241,
                 "w": 244,
                 "h": 241
@@ -106,7 +114,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryCasterPattern.png": {
             "frame": {
-                "x": 1220,
+                "x": 1464,
                 "y": 241,
                 "w": 244,
                 "h": 241
@@ -114,7 +122,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryChaosPattern.png": {
             "frame": {
-                "x": 1464,
+                "x": 1708,
                 "y": 241,
                 "w": 244,
                 "h": 241
@@ -122,15 +130,23 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryChargesPattern.png": {
             "frame": {
-                "x": 1708,
-                "y": 241,
+                "x": 0,
+                "y": 482,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryCharmsPattern.png": {
             "frame": {
-                "x": 0,
+                "x": 244,
+                "y": 482,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryClawsPattern.png": {
+            "frame": {
+                "x": 488,
                 "y": 482,
                 "w": 244,
                 "h": 241
@@ -138,7 +154,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryColdPattern.png": {
             "frame": {
-                "x": 244,
+                "x": 732,
                 "y": 482,
                 "w": 244,
                 "h": 241
@@ -146,7 +162,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryCompanionsPattern.png": {
             "frame": {
-                "x": 488,
+                "x": 976,
                 "y": 482,
                 "w": 244,
                 "h": 241
@@ -154,7 +170,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryCriticalsPattern.png": {
             "frame": {
-                "x": 732,
+                "x": 1220,
                 "y": 482,
                 "w": 244,
                 "h": 241
@@ -162,7 +178,15 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryCursePattern.png": {
             "frame": {
-                "x": 976,
+                "x": 1464,
+                "y": 482,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryDazePattern.png": {
+            "frame": {
+                "x": 1708,
                 "y": 482,
                 "w": 244,
                 "h": 241
@@ -170,31 +194,31 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryDualWieldPattern.png": {
             "frame": {
-                "x": 1220,
-                "y": 482,
+                "x": 0,
+                "y": 723,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryDurationPattern.png": {
             "frame": {
-                "x": 1464,
-                "y": 482,
+                "x": 244,
+                "y": 723,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryElementalPattern.png": {
             "frame": {
-                "x": 1708,
-                "y": 482,
+                "x": 488,
+                "y": 723,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryEnergyPattern.png": {
             "frame": {
-                "x": 0,
+                "x": 732,
                 "y": 723,
                 "w": 244,
                 "h": 241
@@ -202,7 +226,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryEvasionAndEnergyShieldPattern.png": {
             "frame": {
-                "x": 244,
+                "x": 976,
                 "y": 723,
                 "w": 244,
                 "h": 241
@@ -210,7 +234,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryEvasionPattern.png": {
             "frame": {
-                "x": 488,
+                "x": 1220,
                 "y": 723,
                 "w": 244,
                 "h": 241
@@ -218,7 +242,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryFirePattern.png": {
             "frame": {
-                "x": 732,
+                "x": 1464,
                 "y": 723,
                 "w": 244,
                 "h": 241
@@ -226,7 +250,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryFlaskPattern.png": {
             "frame": {
-                "x": 976,
+                "x": 1708,
                 "y": 723,
                 "w": 244,
                 "h": 241
@@ -234,31 +258,47 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryFortifyPattern.png": {
             "frame": {
-                "x": 1220,
-                "y": 723,
+                "x": 0,
+                "y": 964,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryGrenadePattern.png": {
+            "frame": {
+                "x": 244,
+                "y": 964,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryImpalePattern.png": {
             "frame": {
-                "x": 1464,
-                "y": 723,
+                "x": 488,
+                "y": 964,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryImpalePattern2.png": {
+            "frame": {
+                "x": 732,
+                "y": 964,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryInstillationsPattern.png": {
             "frame": {
-                "x": 1708,
-                "y": 723,
+                "x": 976,
+                "y": 964,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryLeechPattern.png": {
             "frame": {
-                "x": 0,
+                "x": 1220,
                 "y": 964,
                 "w": 244,
                 "h": 241
@@ -266,7 +306,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryLifePattern.png": {
             "frame": {
-                "x": 244,
+                "x": 1464,
                 "y": 964,
                 "w": 244,
                 "h": 241
@@ -274,7 +314,7 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryLightningPattern.png": {
             "frame": {
-                "x": 488,
+                "x": 1708,
                 "y": 964,
                 "w": 244,
                 "h": 241
@@ -282,47 +322,47 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryLinkPattern.png": {
             "frame": {
-                "x": 732,
-                "y": 964,
+                "x": 0,
+                "y": 1205,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryMacePattern.png": {
             "frame": {
-                "x": 976,
-                "y": 964,
+                "x": 244,
+                "y": 1205,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryManaPattern.png": {
             "frame": {
-                "x": 1220,
-                "y": 964,
+                "x": 488,
+                "y": 1205,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryMarkPattern.png": {
             "frame": {
-                "x": 1464,
-                "y": 964,
+                "x": 732,
+                "y": 1205,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryMinionDefencePattern.png": {
             "frame": {
-                "x": 1708,
-                "y": 964,
+                "x": 976,
+                "y": 1205,
                 "w": 244,
                 "h": 241
             }
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryMinionOffencePattern.png": {
             "frame": {
-                "x": 0,
+                "x": 1220,
                 "y": 1205,
                 "w": 244,
                 "h": 241
@@ -330,7 +370,15 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryPhysicalPattern.png": {
             "frame": {
-                "x": 244,
+                "x": 1464,
+                "y": 1205,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryPlantPattern.png": {
+            "frame": {
+                "x": 1708,
                 "y": 1205,
                 "w": 244,
                 "h": 241
@@ -338,61 +386,13 @@
         },
         "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryPoisonPattern.png": {
             "frame": {
-                "x": 488,
-                "y": 1205,
-                "w": 244,
-                "h": 241
-            }
-        },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryProjectilePattern.png": {
-            "frame": {
-                "x": 732,
-                "y": 1205,
-                "w": 244,
-                "h": 241
-            }
-        },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryRecoveryPattern.png": {
-            "frame": {
-                "x": 976,
-                "y": 1205,
-                "w": 244,
-                "h": 241
-            }
-        },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryReservationPattern.png": {
-            "frame": {
-                "x": 1220,
-                "y": 1205,
-                "w": 244,
-                "h": 241
-            }
-        },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryShieldPattern.png": {
-            "frame": {
-                "x": 1464,
-                "y": 1205,
-                "w": 244,
-                "h": 241
-            }
-        },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasterySpearsPattern.png": {
-            "frame": {
-                "x": 1708,
-                "y": 1205,
-                "w": 244,
-                "h": 241
-            }
-        },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasterySpellSuppressionPattern.png": {
-            "frame": {
                 "x": 0,
                 "y": 1446,
                 "w": 244,
                 "h": 241
             }
         },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryStaffPattern.png": {
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryProjectilePattern.png": {
             "frame": {
                 "x": 244,
                 "y": 1446,
@@ -400,7 +400,7 @@
                 "h": 241
             }
         },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasterySwordPattern.png": {
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryRecoveryPattern.png": {
             "frame": {
                 "x": 488,
                 "y": 1446,
@@ -408,7 +408,7 @@
                 "h": 241
             }
         },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryThornsPattern.png": {
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryReservationPattern.png": {
             "frame": {
                 "x": 732,
                 "y": 1446,
@@ -416,7 +416,7 @@
                 "h": 241
             }
         },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryTotemPattern.png": {
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryShieldPattern.png": {
             "frame": {
                 "x": 976,
                 "y": 1446,
@@ -424,7 +424,7 @@
                 "h": 241
             }
         },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryTrapsPattern.png": {
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasterySpearsPattern.png": {
             "frame": {
                 "x": 1220,
                 "y": 1446,
@@ -432,7 +432,7 @@
                 "h": 241
             }
         },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryTwoHandsPattern.png": {
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasterySpellSuppressionPattern.png": {
             "frame": {
                 "x": 1464,
                 "y": 1446,
@@ -440,10 +440,66 @@
                 "h": 241
             }
         },
-        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryWarcryPattern.png": {
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryStaffPattern.png": {
             "frame": {
                 "x": 1708,
                 "y": 1446,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryStealthPattern.png": {
+            "frame": {
+                "x": 0,
+                "y": 1687,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasterySwordPattern.png": {
+            "frame": {
+                "x": 244,
+                "y": 1687,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryThornsPattern.png": {
+            "frame": {
+                "x": 488,
+                "y": 1687,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryTotemPattern.png": {
+            "frame": {
+                "x": 732,
+                "y": 1687,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryTrapsPattern.png": {
+            "frame": {
+                "x": 976,
+                "y": 1687,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryTwoHandsPattern.png": {
+            "frame": {
+                "x": 1220,
+                "y": 1687,
+                "w": 244,
+                "h": 241
+            }
+        },
+        "masteryEffectInactive:Art/2DArt/UIImages/InGame/PassiveMastery/MasteryBackgroundGraphic/MasteryWarcryPattern.png": {
+            "frame": {
+                "x": 1464,
+                "y": 1687,
                 "w": 244,
                 "h": 241
             }
@@ -454,7 +510,7 @@
         "scale": "0.5",
         "size": {
             "w": 1952,
-            "h": 1687
+            "h": 1928
         }
     }
 }

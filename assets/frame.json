@@ -40,7 +40,7 @@
                 "h": 102
             }
         },
-        "frame:AscendancyFrameNotableBacking": {
+        "frame:AscendancyFrameNotableAllocated": {
             "frame": {
                 "x": 206,
                 "y": 111,
@@ -48,7 +48,7 @@
                 "h": 102
             }
         },
-        "frame:AscendancyFrameNotableAllocated": {
+        "frame:AscendancyFrameMultichoiceUnallocated": {
             "frame": {
                 "x": 0,
                 "y": 213,
@@ -56,23 +56,23 @@
                 "h": 102
             }
         },
-        "frame:JewelSocketClusterAltNormal1Small": {
+        "frame:AscendancyFrameMultichoiceCanAllocate": {
             "frame": {
                 "x": 103,
                 "y": 213,
-                "w": 100,
-                "h": 100
+                "w": 103,
+                "h": 102
             }
         },
-        "frame:JewelSocketClusterAltNormal1Medium": {
+        "frame:AscendancyFrameMultichoiceAllocated": {
             "frame": {
-                "x": 203,
+                "x": 206,
                 "y": 213,
-                "w": 100,
-                "h": 100
+                "w": 103,
+                "h": 102
             }
         },
-        "frame:JewelSocketClusterAltNormal1Large": {
+        "frame:JewelSocketClusterAltNormal1Small": {
             "frame": {
                 "x": 327,
                 "y": 0,
@@ -80,7 +80,7 @@
                 "h": 100
             }
         },
-        "frame:JewelSocketClusterAltCanAllocate1Small": {
+        "frame:JewelSocketClusterAltNormal1Medium": {
             "frame": {
                 "x": 327,
                 "y": 100,
@@ -88,7 +88,7 @@
                 "h": 100
             }
         },
-        "frame:JewelSocketClusterAltCanAllocate1Medium": {
+        "frame:JewelSocketClusterAltNormal1Large": {
             "frame": {
                 "x": 327,
                 "y": 200,
@@ -96,7 +96,7 @@
                 "h": 100
             }
         },
-        "frame:JewelSocketClusterAltCanAllocate1Large": {
+        "frame:JewelSocketClusterAltCanAllocate1Small": {
             "frame": {
                 "x": 0,
                 "y": 315,
@@ -104,7 +104,7 @@
                 "h": 100
             }
         },
-        "frame:JewelSocketAltNormal": {
+        "frame:JewelSocketClusterAltCanAllocate1Medium": {
             "frame": {
                 "x": 100,
                 "y": 315,
@@ -112,7 +112,7 @@
                 "h": 100
             }
         },
-        "frame:JewelSocketAltCanAllocate": {
+        "frame:JewelSocketClusterAltCanAllocate1Large": {
             "frame": {
                 "x": 200,
                 "y": 315,
@@ -120,7 +120,7 @@
                 "h": 100
             }
         },
-        "frame:JewelSocketAltActive": {
+        "frame:JewelSocketAltNormal": {
             "frame": {
                 "x": 300,
                 "y": 315,
@@ -128,10 +128,26 @@
                 "h": 100
             }
         },
-        "frame:AscendancyFrameNormalUnallocated": {
+        "frame:JewelSocketAltCanAllocate": {
             "frame": {
                 "x": 427,
                 "y": 0,
+                "w": 100,
+                "h": 100
+            }
+        },
+        "frame:JewelSocketAltActive": {
+            "frame": {
+                "x": 427,
+                "y": 100,
+                "w": 100,
+                "h": 100
+            }
+        },
+        "frame:AscendancyFrameNormalUnallocated": {
+            "frame": {
+                "x": 427,
+                "y": 200,
                 "w": 80,
                 "h": 80
             }
@@ -139,38 +155,30 @@
         "frame:AscendancyFrameNormalCanAllocate": {
             "frame": {
                 "x": 427,
-                "y": 80,
-                "w": 80,
-                "h": 80
-            }
-        },
-        "frame:AscendancyFrameNormalBacking": {
-            "frame": {
-                "x": 427,
-                "y": 160,
+                "y": 280,
                 "w": 80,
                 "h": 80
             }
         },
         "frame:AscendancyFrameNormalAllocated": {
             "frame": {
-                "x": 427,
-                "y": 240,
+                "x": 0,
+                "y": 415,
                 "w": 80,
                 "h": 80
             }
         },
         "frame:OracleFrameNotableUnallocated": {
             "frame": {
-                "x": 427,
-                "y": 320,
+                "x": 80,
+                "y": 415,
                 "w": 76,
                 "h": 76
             }
         },
         "frame:OracleFrameNotableCanAllocate": {
             "frame": {
-                "x": 0,
+                "x": 156,
                 "y": 415,
                 "w": 76,
                 "h": 76
@@ -178,7 +186,7 @@
         },
         "frame:OracleFrameNotableAllocated": {
             "frame": {
-                "x": 76,
+                "x": 232,
                 "y": 415,
                 "w": 76,
                 "h": 76
@@ -186,7 +194,7 @@
         },
         "frame:NotableFrameUnallocated": {
             "frame": {
-                "x": 152,
+                "x": 308,
                 "y": 415,
                 "w": 76,
                 "h": 76
@@ -194,7 +202,7 @@
         },
         "frame:NotableFrameCanAllocate": {
             "frame": {
-                "x": 228,
+                "x": 384,
                 "y": 415,
                 "w": 76,
                 "h": 76
@@ -202,112 +210,112 @@
         },
         "frame:NotableFrameAllocated": {
             "frame": {
-                "x": 304,
-                "y": 415,
+                "x": 527,
+                "y": 0,
                 "w": 76,
                 "h": 76
             }
         },
         "frame:JewelFrameUnallocated": {
             "frame": {
-                "x": 380,
-                "y": 415,
+                "x": 527,
+                "y": 76,
                 "w": 76,
                 "h": 76
             }
         },
         "frame:JewelFrameCanAllocate": {
             "frame": {
-                "x": 507,
-                "y": 0,
+                "x": 527,
+                "y": 152,
                 "w": 76,
                 "h": 76
             }
         },
         "frame:JewelFrameAllocated": {
             "frame": {
-                "x": 507,
-                "y": 76,
+                "x": 527,
+                "y": 228,
                 "w": 76,
                 "h": 76
             }
         },
         "frame:BlightedNotableFrameUnallocated": {
             "frame": {
-                "x": 507,
-                "y": 152,
+                "x": 527,
+                "y": 304,
                 "w": 76,
                 "h": 76
             }
         },
         "frame:BlightedNotableFrameCanAllocate": {
             "frame": {
-                "x": 507,
-                "y": 228,
+                "x": 527,
+                "y": 380,
                 "w": 76,
                 "h": 76
             }
         },
         "frame:BlightedNotableFrameAllocated": {
             "frame": {
-                "x": 507,
-                "y": 304,
+                "x": 0,
+                "y": 495,
                 "w": 76,
                 "h": 76
             }
         },
         "frame:PSSkillFrameHighlighted": {
             "frame": {
-                "x": 507,
-                "y": 380,
+                "x": 427,
+                "y": 360,
                 "w": 51,
                 "h": 51
             }
         },
         "frame:PSSkillFrameActive": {
             "frame": {
-                "x": 507,
-                "y": 431,
+                "x": 460,
+                "y": 415,
                 "w": 51,
                 "h": 51
             }
         },
         "frame:PSSkillFrame": {
             "frame": {
-                "x": 456,
-                "y": 415,
+                "x": 76,
+                "y": 495,
                 "w": 51,
                 "h": 51
             }
         },
         "frame:OracleFrameUnallocated": {
             "frame": {
-                "x": 0,
-                "y": 491,
+                "x": 127,
+                "y": 495,
                 "w": 51,
                 "h": 51
             }
         },
         "frame:OracleFrameCanAllocate": {
             "frame": {
-                "x": 51,
-                "y": 491,
+                "x": 178,
+                "y": 495,
                 "w": 51,
                 "h": 51
             }
         },
         "frame:OracleFrameAllocated": {
             "frame": {
-                "x": 102,
-                "y": 491,
+                "x": 229,
+                "y": 495,
                 "w": 51,
                 "h": 51
             }
         },
         "frame:AscendancyStartNode": {
             "frame": {
-                "x": 153,
-                "y": 491,
+                "x": 478,
+                "y": 360,
                 "w": 45,
                 "h": 45
             }
@@ -317,8 +325,8 @@
         "image": "frame.webp",
         "scale": "0.5",
         "size": {
-            "w": 583,
-            "h": 542
+            "w": 603,
+            "h": 571
         }
     }
 }
