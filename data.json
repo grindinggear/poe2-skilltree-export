@@ -11702,14 +11702,22 @@
         "895": {
             "x": -1616.71,
             "y": -149.625,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "55625"
+            ]
         },
         "896": {
             "x": -1614.47,
             "y": 111.375,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "48343"
+            ]
         },
         "897": {
             "x": -1600.64,
@@ -12110,8 +12118,12 @@
         "930": {
             "x": -1175.11,
             "y": 1120.83,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "7855"
+            ]
         },
         "931": {
             "x": -1170.19,
@@ -12241,8 +12253,12 @@
         "941": {
             "x": -1034.7,
             "y": 1248.2,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "61559"
+            ]
         },
         "942": {
             "x": -1025.74,
@@ -12277,8 +12293,12 @@
         "945": {
             "x": -1018.34,
             "y": -1251.36,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "44745"
+            ]
         },
         "946": {
             "x": -1001.33,
@@ -12390,14 +12410,22 @@
         "955": {
             "x": -880.405,
             "y": 1357.35,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "30762"
+            ]
         },
         "956": {
             "x": -813.675,
             "y": -1404.54,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "7753"
+            ]
         },
         "957": {
             "x": -795.155,
@@ -12452,8 +12480,12 @@
         "962": {
             "x": -716.195,
             "y": 1450.93,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "9654"
+            ]
         },
         "963": {
             "x": -692.155,
@@ -12556,8 +12588,12 @@
         "971": {
             "x": -590.265,
             "y": -1514.71,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "57906"
+            ]
         },
         "972": {
             "x": -572.845,
@@ -12572,8 +12608,12 @@
         "973": {
             "x": -541.875,
             "y": 1523.95,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "61963"
+            ]
         },
         "974": {
             "x": -525.445,
@@ -12852,8 +12892,12 @@
         "996": {
             "x": -361.065,
             "y": 1578.99,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "64768"
+            ]
         },
         "997": {
             "x": -344.325,
@@ -13949,14 +13993,22 @@
         "1088": {
             "x": 583.585,
             "y": -1512.56,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "34570"
+            ]
         },
         "1089": {
             "x": 586.655,
             "y": 1502.59,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "14354"
+            ]
         },
         "1090": {
             "x": 587.115,
@@ -14156,14 +14208,22 @@
         "1105": {
             "x": 814.325,
             "y": 1392.07,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "49123"
+            ]
         },
         "1106": {
             "x": 817.375,
             "y": -1413.27,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "46213"
+            ]
         },
         "1107": {
             "x": 824.725,
@@ -14290,14 +14350,22 @@
         "1116": {
             "x": 1022.23,
             "y": -1267.47,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "17386"
+            ]
         },
         "1117": {
             "x": 1029.72,
             "y": 1257.45,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "52660"
+            ]
         },
         "1118": {
             "x": 1029.73,
@@ -14985,8 +15053,12 @@
         "1180": {
             "x": 1607.27,
             "y": -149.625,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "22820"
+            ]
         },
         "1181": {
             "x": 1609.09,
@@ -15001,8 +15073,12 @@
         "1182": {
             "x": 1612.32,
             "y": 117.865,
-            "orbits": [],
-            "nodes": []
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "49308"
+            ]
         },
         "1183": {
             "x": 1628.24,
@@ -24916,6 +24992,16 @@
             ]
         },
         "2001": {
+            "x": 16511,
+            "y": 6771.19,
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "57253"
+            ]
+        },
+        "2002": {
             "x": 16578.8,
             "y": 6892.92,
             "orbits": [
@@ -24925,7 +25011,7 @@
                 "16433"
             ]
         },
-        "2002": {
+        "2003": {
             "x": 16578.8,
             "y": 7175.17,
             "orbits": [
@@ -24935,7 +25021,7 @@
                 "12183"
             ]
         },
-        "2003": {
+        "2004": {
             "x": 16582.5,
             "y": 6188.03,
             "orbits": [
@@ -24945,7 +25031,7 @@
                 "46454"
             ]
         },
-        "2004": {
+        "2005": {
             "x": 16582.5,
             "y": 6520.23,
             "orbits": [
@@ -24955,7 +25041,17 @@
                 "36676"
             ]
         },
-        "2005": {
+        "2006": {
+            "x": 16647.3,
+            "y": 6772,
+            "orbits": [
+                0
+            ],
+            "nodes": [
+                "12795"
+            ]
+        },
+        "2007": {
             "x": 16767.9,
             "y": 6660.26,
             "orbits": [
@@ -24965,7 +25061,7 @@
                 "40"
             ]
         },
-        "2006": {
+        "2008": {
             "x": 16832.5,
             "y": 6899.92,
             "orbits": [
@@ -24975,7 +25071,7 @@
                 "39292"
             ]
         },
-        "2007": {
+        "2009": {
             "x": 17068.2,
             "y": 5003.15,
             "orbits": [
@@ -24985,7 +25081,7 @@
                 "35187"
             ]
         },
-        "2008": {
+        "2010": {
             "x": 17089.2,
             "y": -4645.15,
             "orbits": [],
@@ -25013,7 +25109,7 @@
                 "74"
             ]
         },
-        "2009": {
+        "2011": {
             "x": 17403,
             "y": 5239.3,
             "orbits": [
@@ -25023,7 +25119,7 @@
                 "41008"
             ]
         },
-        "2010": {
+        "2012": {
             "x": 17473,
             "y": 4968.58,
             "orbits": [
@@ -25033,7 +25129,7 @@
                 "42441"
             ]
         },
-        "2011": {
+        "2013": {
             "x": 17635.2,
             "y": 5155.06,
             "orbits": [
@@ -25043,7 +25139,7 @@
                 "43095"
             ]
         },
-        "2012": {
+        "2014": {
             "x": 17869.6,
             "y": 5440.52,
             "orbits": [
@@ -25053,7 +25149,7 @@
                 "528"
             ]
         },
-        "2013": {
+        "2015": {
             "x": 17979.2,
             "y": 5031.73,
             "orbits": [
@@ -25063,7 +25159,7 @@
                 "19233"
             ]
         },
-        "2014": {
+        "2016": {
             "x": 18015,
             "y": 7131.15,
             "orbits": [
@@ -25091,7 +25187,7 @@
                 "63493"
             ]
         },
-        "2015": {
+        "2017": {
             "x": 18202.2,
             "y": 5307,
             "orbits": [
@@ -25101,7 +25197,7 @@
                 "55796"
             ]
         },
-        "2016": {
+        "2018": {
             "x": 18386,
             "y": 5659.28,
             "orbits": [
@@ -25111,7 +25207,7 @@
                 "9294"
             ]
         },
-        "2017": {
+        "2019": {
             "x": 18536.8,
             "y": 5093.42,
             "orbits": [
@@ -25121,7 +25217,7 @@
                 "7979"
             ]
         },
-        "2018": {
+        "2020": {
             "x": 18743,
             "y": 5659.28,
             "orbits": [
@@ -25131,7 +25227,7 @@
                 "46071"
             ]
         },
-        "2019": {
+        "2021": {
             "x": 18769.2,
             "y": 5458.94,
             "orbits": [
@@ -25141,7 +25237,7 @@
                 "35033"
             ]
         },
-        "2020": {
+        "2022": {
             "x": 18846.7,
             "y": 5272.28,
             "orbits": [
@@ -25151,7 +25247,7 @@
                 "60662"
             ]
         },
-        "2021": {
+        "2023": {
             "x": 18923.7,
             "y": 5066.02,
             "orbits": [],
@@ -25159,7 +25255,7 @@
                 "41736"
             ]
         },
-        "2022": {
+        "2024": {
             "x": 19245.4,
             "y": 5152.57,
             "orbits": [
@@ -25169,7 +25265,7 @@
                 "2702"
             ]
         },
-        "2023": {
+        "2025": {
             "x": 19301.1,
             "y": 7557.78,
             "orbits": [
@@ -25179,7 +25275,7 @@
                 "7068"
             ]
         },
-        "2024": {
+        "2026": {
             "x": 19423,
             "y": 4802.1,
             "orbits": [
@@ -25189,7 +25285,7 @@
                 "3065"
             ]
         },
-        "2025": {
+        "2027": {
             "x": 19517,
             "y": 5152.57,
             "orbits": [
@@ -25199,7 +25295,7 @@
                 "63254"
             ]
         },
-        "2026": {
+        "2028": {
             "x": 19517,
             "y": 5382.8,
             "orbits": [
@@ -25209,7 +25305,7 @@
                 "6109"
             ]
         },
-        "2027": {
+        "2029": {
             "x": 19610.8,
             "y": 4802.21,
             "orbits": [
@@ -25219,7 +25315,7 @@
                 "47312"
             ]
         },
-        "2028": {
+        "2030": {
             "x": 19683.7,
             "y": 7892.81,
             "orbits": [
@@ -25229,7 +25325,7 @@
                 "3223"
             ]
         },
-        "2029": {
+        "2031": {
             "x": 19778.6,
             "y": 5152.57,
             "orbits": [
@@ -25239,7 +25335,7 @@
                 "5563"
             ]
         },
-        "2030": {
+        "2032": {
             "x": 20236,
             "y": 7966.04,
             "orbits": [
@@ -25249,7 +25345,7 @@
                 "34785"
             ]
         },
-        "2031": {
+        "2033": {
             "x": 20731.9,
             "y": 7069.32,
             "orbits": [
@@ -25259,7 +25355,7 @@
                 "18280"
             ]
         },
-        "2032": {
+        "2034": {
             "x": 20951.5,
             "y": 7487.17,
             "orbits": [
@@ -25269,7 +25365,7 @@
                 "62804"
             ]
         },
-        "2033": {
+        "2035": {
             "x": 20967,
             "y": 7709.04,
             "orbits": [
@@ -25279,7 +25375,7 @@
                 "17058"
             ]
         },
-        "2034": {
+        "2036": {
             "x": 20967,
             "y": 7966.04,
             "orbits": [
@@ -25289,7 +25385,7 @@
                 "42017"
             ]
         },
-        "2035": {
+        "2037": {
             "x": 20967,
             "y": 8223.04,
             "orbits": [
@@ -25299,7 +25395,7 @@
                 "58574"
             ]
         },
-        "2036": {
+        "2038": {
             "x": 21033.7,
             "y": 7111.65,
             "orbits": [
@@ -25309,7 +25405,7 @@
                 "37972"
             ]
         },
-        "2037": {
+        "2039": {
             "x": 21042.4,
             "y": 6772.6,
             "orbits": [
@@ -25319,7 +25415,7 @@
                 "38813"
             ]
         },
-        "2038": {
+        "2040": {
             "x": 21105.6,
             "y": 7372.78,
             "orbits": [],
@@ -25327,7 +25423,7 @@
                 "36365"
             ]
         },
-        "2039": {
+        "2041": {
             "x": 21267.8,
             "y": 7257.88,
             "orbits": [
@@ -25337,7 +25433,7 @@
                 "4891"
             ]
         },
-        "2040": {
+        "2042": {
             "x": 21304,
             "y": 6898.21,
             "orbits": [
@@ -25347,7 +25443,7 @@
                 "30100"
             ]
         },
-        "2041": {
+        "2043": {
             "x": 21311.1,
             "y": 7621.8,
             "orbits": [
@@ -25357,7 +25453,7 @@
                 "58149"
             ]
         },
-        "2042": {
+        "2044": {
             "x": 21360,
             "y": 6508.8,
             "orbits": [
@@ -25367,7 +25463,7 @@
                 "37046"
             ]
         },
-        "2043": {
+        "2045": {
             "x": 21491.7,
             "y": 7497.75,
             "orbits": [
@@ -25377,7 +25473,7 @@
                 "60859"
             ]
         },
-        "2044": {
+        "2046": {
             "x": 21533.2,
             "y": 7093.73,
             "orbits": [
@@ -25387,7 +25483,7 @@
                 "30233"
             ]
         },
-        "2045": {
+        "2047": {
             "x": 21668.5,
             "y": 7437.71,
             "orbits": [
@@ -25397,7 +25493,7 @@
                 "22661"
             ]
         },
-        "2046": {
+        "2048": {
             "x": 21814.3,
             "y": 7038.65,
             "orbits": [
@@ -64338,7 +64434,6 @@
                 "29997"
             ],
             "in": [
-                "37084",
                 "37258"
             ]
         },
@@ -64402,7 +64497,6 @@
             "x": -5113.71,
             "y": 7539.33,
             "out": [
-                "58815",
                 "10048"
             ],
             "in": [
@@ -73572,7 +73666,7 @@
                 "DilutedLiquidGreed"
             ],
             "stats": [
-                "10% increased [CriticalDamageBonus|Critical Damage Bonus] for each Enemy you've [Pinned] in the past 8 seconds"
+                "10% increased [CriticalDamageBonus|Critical Damage Bonus] for each Enemy you've [Pinned] in the past 8 seconds, up to 50%"
             ],
             "group": 658,
             "orbit": 0,
@@ -91286,6 +91380,34 @@
                 "11752"
             ]
         },
+        "55625": {
+            "id": null,
+            "skill": 55625,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 895,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -1616.71,
+            "y": -149.625,
+            "out": [],
+            "in": []
+        },
+        "48343": {
+            "id": null,
+            "skill": 48343,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 896,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -1614.47,
+            "y": 111.375,
+            "out": [],
+            "in": []
+        },
         "10169": {
             "id": "DeliriumAnoint_Unfettered",
             "skill": 10169,
@@ -91437,7 +91559,8 @@
             ],
             "in": [
                 "46325",
-                "47175"
+                "47175",
+                "57253"
             ]
         },
         "36358": {
@@ -92417,7 +92540,8 @@
             ],
             "in": [
                 "1913",
-                "47175"
+                "47175",
+                "57253"
             ]
         },
         "13855": {
@@ -93268,7 +93392,7 @@
                         "displayMode": 0
                     }
                 ],
-                "secDescrText": "Build [Glory] by [Attack|Attacking] enemies. When you have maximum [Glory], you may [Channelling|Channel] to ride into battle on the Liberator's Chariot, causing significant [Stun] buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. Provides a [Banner] [Aura] while [Channelling] which is placed when the charge ends. The speed of this Skill is affected by movement speed insteaf of [Attack] speed.",
+                "secDescrText": "Build [Glory] by [Attack|Attacking] enemies. When you have maximum [Glory], you may [Channelling|Channel] to ride into battle on the Liberator's Chariot, causing significant [Stun] buildup and exploding when crashing into obstacles. Provides a [Banner] [Aura] while [Channelling] which is placed when the charge ends. The speed of this Skill is affected by movement speed instead of [Attack] speed.",
                 "gemTabs": [
                     {
                         "name": "Charge",
@@ -93761,6 +93885,20 @@
             "in": [
                 "62323"
             ]
+        },
+        "7855": {
+            "id": null,
+            "skill": 7855,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 930,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -1175.11,
+            "y": 1120.83,
+            "out": [],
+            "in": []
         },
         "315": {
             "id": "bleed1",
@@ -94730,6 +94868,20 @@
                 "23091"
             ]
         },
+        "61559": {
+            "id": null,
+            "skill": 61559,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 941,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -1034.7,
+            "y": 1248.2,
+            "out": [],
+            "in": []
+        },
         "24087": {
             "id": "infusion3",
             "skill": 24087,
@@ -94802,6 +94954,20 @@
             "in": [
                 "54200"
             ]
+        },
+        "44745": {
+            "id": null,
+            "skill": 44745,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 945,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -1018.34,
+            "y": -1251.36,
+            "out": [],
+            "in": []
         },
         "59740": {
             "id": "jewel_slot1980",
@@ -95776,6 +95942,34 @@
                 "10354"
             ]
         },
+        "30762": {
+            "id": null,
+            "skill": 30762,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 955,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -880.405,
+            "y": 1357.35,
+            "out": [],
+            "in": []
+        },
+        "7753": {
+            "id": null,
+            "skill": 7753,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 956,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -813.675,
+            "y": -1404.54,
+            "out": [],
+            "in": []
+        },
         "10694": {
             "id": "AscendancyWitch1Notable11_",
             "skill": 10694,
@@ -95890,6 +96084,20 @@
                 "47555",
                 "22419"
             ]
+        },
+        "9654": {
+            "id": null,
+            "skill": 9654,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 962,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -716.195,
+            "y": 1450.93,
+            "out": [],
+            "in": []
         },
         "13359": {
             "id": "cold14",
@@ -96560,6 +96768,20 @@
                 "39752"
             ]
         },
+        "57906": {
+            "id": null,
+            "skill": 57906,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 971,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -590.265,
+            "y": -1514.71,
+            "out": [],
+            "in": []
+        },
         "8875": {
             "id": "shock_mitigation7",
             "skill": 8875,
@@ -96579,6 +96801,20 @@
             "in": [
                 "23724"
             ]
+        },
+        "61963": {
+            "id": null,
+            "skill": 61963,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 973,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -541.875,
+            "y": 1523.95,
+            "out": [],
+            "in": []
         },
         "58714": {
             "id": "grenades10",
@@ -98237,6 +98473,20 @@
                 "1755",
                 "4739"
             ]
+        },
+        "64768": {
+            "id": null,
+            "skill": 64768,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 996,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": -361.065,
+            "y": 1578.99,
+            "out": [],
+            "in": []
         },
         "32976": {
             "id": "attributes100_",
@@ -100501,7 +100751,8 @@
                 "56216"
             ],
             "in": [
-                "30346"
+                "30346",
+                "12795"
             ]
         },
         "46819": {
@@ -102734,7 +102985,8 @@
             ],
             "in": [
                 "22419",
-                "54447"
+                "54447",
+                "12795"
             ]
         },
         "14460": {
@@ -105592,7 +105844,7 @@
             },
             "ascendancyId": "Duelist1",
             "stats": [
-                "Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within the its radius"
+                "Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within its radius"
             ],
             "flavourText": [
                 "Move as thunder. You and the storm strike as one."
@@ -105717,7 +105969,7 @@
                         "identified": true,
                         "properties": [
                             {
-                                "name": "[Attack], [Trigger], [AoESkill|AoE], [Fire], [DurationSkill|Duration]",
+                                "name": "[Attack], [Trigger], [Melee], [AoESkill|AoE], [Fire], [DurationSkill|Duration]",
                                 "values": [],
                                 "displayMode": 0
                             },
@@ -105914,7 +106166,7 @@
                                 "type": 96
                             }
                         ],
-                        "secDescrText": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. [Projectile|Projectiles] that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
+                        "secDescrText": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Non-[Return|Returning] [Projectile|Projectiles] that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
                         "gemTabs": [
                             {
                                 "name": "Tempest of the Snowy Peaks",
@@ -106056,7 +106308,7 @@
                                             }
                                         ],
                                         "stats": [
-                                            "[Limit] 5 Living Conduits",
+                                            "[Limit] 8 Living Conduits",
                                             "Living Conduit duration is 30 seconds",
                                             "Living Conduits disperse after 3 Bolts"
                                         ],
@@ -106223,6 +106475,34 @@
                 "9029",
                 "62321"
             ]
+        },
+        "34570": {
+            "id": null,
+            "skill": 34570,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 1088,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 583.585,
+            "y": -1512.56,
+            "out": [],
+            "in": []
+        },
+        "14354": {
+            "id": null,
+            "skill": 14354,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 1089,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 586.655,
+            "y": 1502.59,
+            "out": [],
+            "in": []
         },
         "143": {
             "id": "mana_flasks22",
@@ -106529,7 +106809,7 @@
                 "LiquidDisgust"
             ],
             "stats": [
-                "30% chance to [Pierce|Pierce] an Enemy",
+                "+30% [Surpassing] chance to [Pierce|Pierce] a target",
                 "[Projectile|Projectiles] have 10% chance to [Chain] an additional time from terrain"
             ],
             "group": 1093,
@@ -106615,7 +106895,7 @@
             "name": "Pierce Chance",
             "icon": "Art/2DArt/SkillIcons/passives/projectilespeed.png",
             "stats": [
-                "15% chance to [Pierce|Pierce] an Enemy"
+                "+15% [Surpassing] chance to [Pierce|Pierce] a target"
             ],
             "group": 1093,
             "orbit": 2,
@@ -106655,7 +106935,7 @@
             "name": "Pierce Chance",
             "icon": "Art/2DArt/SkillIcons/passives/projectilespeed.png",
             "stats": [
-                "15% chance to [Pierce|Pierce] an Enemy"
+                "+15% [Surpassing] chance to [Pierce|Pierce] a target"
             ],
             "group": 1093,
             "orbit": 3,
@@ -107354,6 +107634,34 @@
             "in": [
                 "21540"
             ]
+        },
+        "49123": {
+            "id": null,
+            "skill": 49123,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 1105,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 814.325,
+            "y": 1392.07,
+            "out": [],
+            "in": []
+        },
+        "46213": {
+            "id": null,
+            "skill": 46213,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 1106,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 817.375,
+            "y": -1413.27,
+            "out": [],
+            "in": []
         },
         "42818": {
             "id": "mana_flasks19",
@@ -108315,6 +108623,34 @@
                 "35653",
                 "3717"
             ]
+        },
+        "17386": {
+            "id": null,
+            "skill": 17386,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 1116,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 1022.23,
+            "y": -1267.47,
+            "out": [],
+            "in": []
+        },
+        "52660": {
+            "id": null,
+            "skill": 52660,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 1117,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 1029.72,
+            "y": 1257.45,
+            "out": [],
+            "in": []
         },
         "22271": {
             "id": "lightning23_",
@@ -110133,7 +110469,7 @@
                         "identified": true,
                         "properties": [
                             {
-                                "name": "[Attack], [Trigger], [Melee], [Sustained], [DurationSkill|Duration]",
+                                "name": "[Attack], [Trigger], [Melee], [AoESkill|AoE], [Sustained], [DurationSkill|Duration]",
                                 "values": [],
                                 "displayMode": 0
                             },
@@ -111781,6 +112117,20 @@
                 "42076"
             ]
         },
+        "22820": {
+            "id": null,
+            "skill": 22820,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 1180,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 1607.27,
+            "y": -149.625,
+            "out": [],
+            "in": []
+        },
         "54783": {
             "id": "mastery_energy_shield_6485",
             "skill": 54783,
@@ -111798,6 +112148,20 @@
             "in": [
                 "46972"
             ]
+        },
+        "49308": {
+            "id": null,
+            "skill": 49308,
+            "name": "",
+            "icon": "",
+            "stats": [],
+            "group": 1182,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 1612.32,
+            "y": 117.865,
+            "out": [],
+            "in": []
         },
         "36495": {
             "id": "mastery_grenade_6806",
@@ -122212,7 +122576,7 @@
             "icon": "Art/2DArt/SkillIcons/passives/ProjectilesNotable.png",
             "isNotable": true,
             "stats": [
-                "15% chance to [Pierce|Pierce] an Enemy",
+                "+15% [Surpassing] chance to [Pierce|Pierce] a target",
                 "15% increased [Projectile] Damage"
             ],
             "group": 1314,
@@ -149300,7 +149664,7 @@
                 "LiquidDisgust"
             ],
             "stats": [
-                "50% chance to [Pierce|Pierce] an Enemy"
+                "+50% [Surpassing] chance to [Pierce|Pierce] a target"
             ],
             "group": 1709,
             "orbit": 3,
@@ -149451,7 +149815,7 @@
             "name": "Pierce Chance",
             "icon": "Art/2DArt/SkillIcons/passives/projectilespeed.png",
             "stats": [
-                "15% chance to [Pierce|Pierce] an Enemy"
+                "+15% [Surpassing] chance to [Pierce|Pierce] a target"
             ],
             "group": 1709,
             "orbit": 7,
@@ -172384,7 +172748,7 @@
                                     {
                                         "stats": [
                                             "11 to 21 base [Physical] Damage",
-                                            "Inflicts [Bleeding|Bleeding] on [Hit]",
+                                            "Inflicts [Bleeding|Bleeding]",
                                             "Consumes 5 Charges from your Mana [Flask]",
                                             "Explosion radius is 1.8 metres",
                                             "[Aggravate] [Bleeding] on [Hit]"
@@ -172485,6 +172849,32 @@
                 "16"
             ]
         },
+        "57253": {
+            "id": "AscendancyRanger3Notable8_3",
+            "skill": 57253,
+            "name": "Path of the Warrior",
+            "icon": "Art/2DArt/SkillIcons/passives/PathFinder/PathfinderPathoftheWarrior.png",
+            "ascendancyId": "Ranger3",
+            "isMultipleChoiceOption": true,
+            "grantedPassivePoints": 4,
+            "stats": [
+                "Can Allocate Passive Skills from the Warrior's starting point",
+                "Grants 4 Passive Skill Points"
+            ],
+            "group": 2001,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 16511,
+            "y": 6771.19,
+            "out": [
+                "38646",
+                "3936"
+            ],
+            "multipleChoiceParent": 16433,
+            "in": [
+                "16433"
+            ]
+        },
         "16433": {
             "id": "AscendancyRanger3Notable8_Choice_",
             "skill": 16433,
@@ -172492,29 +172882,17 @@
             "icon": "Art/2DArt/SkillIcons/passives/PathFinder/PathfinderMultichoicePath.png",
             "isNotable": true,
             "ascendancyId": "Ranger3",
-            "isMultipleChoiceVariant": true,
-            "variantEffects": [
-                {
-                    "effect": 12795,
-                    "stats": [
-                        "Can Allocate Passive Skills from the Sorceress's starting point"
-                    ]
-                },
-                {
-                    "effect": 57253,
-                    "stats": [
-                        "Can Allocate Passive Skills from the Warrior's starting point"
-                    ]
-                }
-            ],
+            "isMultipleChoice": true,
             "stats": [],
-            "group": 2001,
+            "group": 2002,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 16578.8,
             "y": 6892.92,
             "out": [
-                "36676"
+                "36676",
+                "57253",
+                "12795"
             ],
             "in": [
                 "12183"
@@ -172530,7 +172908,7 @@
             "stats": [
                 "Grants 1 Passive Skill Point"
             ],
-            "group": 2002,
+            "group": 2003,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 16578.8,
@@ -172552,7 +172930,7 @@
             "stats": [
                 "Attribute Passive Skills can instead grant 5% increased Damage\nAttribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]\nAttribute Passive Skills can instead grant 5% increased Cost [Efficiency]"
             ],
-            "group": 2003,
+            "group": 2004,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 16582.5,
@@ -172572,7 +172950,7 @@
             "stats": [
                 "Grants 1 Passive Skill Point"
             ],
-            "group": 2004,
+            "group": 2005,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 16582.5,
@@ -172580,6 +172958,32 @@
             "out": [
                 "46454"
             ],
+            "in": [
+                "16433"
+            ]
+        },
+        "12795": {
+            "id": "AscendancyRanger3Notable8_1",
+            "skill": 12795,
+            "name": "Path of the Sorceress",
+            "icon": "Art/2DArt/SkillIcons/passives/PathFinder/PathfinderPathoftheSorceress.png",
+            "ascendancyId": "Ranger3",
+            "isMultipleChoiceOption": true,
+            "grantedPassivePoints": 4,
+            "stats": [
+                "Can Allocate Passive Skills from the Sorceress's starting point",
+                "Grants 4 Passive Skill Points"
+            ],
+            "group": 2006,
+            "orbit": 0,
+            "orbitIndex": 0,
+            "x": 16647.3,
+            "y": 6772,
+            "out": [
+                "4739",
+                "44871"
+            ],
+            "multipleChoiceParent": 16433,
             "in": [
                 "16433"
             ]
@@ -172594,7 +172998,7 @@
             "stats": [
                 "60% of [Evasion|Evasion Rating] also grants [ElementalDamage|Elemental Damage] reduction"
             ],
-            "group": 2005,
+            "group": 2007,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 16767.9,
@@ -172613,7 +173017,7 @@
             "stats": [
                 "20% increased [Evasion|Evasion Rating]"
             ],
-            "group": 2006,
+            "group": 2008,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 16832.5,
@@ -172644,7 +173048,7 @@
                 "20% increased Movement Speed while an enemy with an [RevealWeakness|Open Weakness] is in your [Presence]",
                 "40% increased [SkillSpeed|Skill Speed] while an enemy with an [RevealWeakness|Open Weakness] is in your [Presence]"
             ],
-            "group": 2007,
+            "group": 2009,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 17068.2,
@@ -172724,7 +173128,7 @@
             "stats": [
                 "Grants Skill: <underline>{Keeper of the Flame}"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 45,
             "x": 18308.8,
@@ -172849,7 +173253,7 @@
             "stats": [
                 "Grants Skill: <underline>{Archon of Chayula}"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 133,
             "x": 16479.7,
@@ -172894,7 +173298,7 @@
                 }
             ],
             "stats": [],
-            "group": 2008,
+            "group": 2010,
             "orbit": 6,
             "orbitIndex": 25,
             "x": 17776.5,
@@ -172914,7 +173318,7 @@
             "stats": [
                 "[Leech] recovers based on [Chaos] Damage as well as [Physical] Damage"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 6,
             "orbitIndex": 2,
             "x": 17234.9,
@@ -172936,7 +173340,7 @@
                 "20% of [Physical|Physical Damage] taken as [Chaos|Chaos Damage]",
                 "[Chaos] Resistance is doubled"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 8,
             "orbitIndex": 4,
             "x": 17457.2,
@@ -173018,7 +173422,7 @@
             "stats": [
                 "Grants Skill: <underline>{Into the Breach}"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 5,
             "orbitIndex": 16,
             "x": 17736.3,
@@ -173071,7 +173475,7 @@
                 "[Remnant|Remnants] you create have 50% increased effect",
                 "[Remnant|Remnants] can be collected from 50% further away"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 5,
             "orbitIndex": 28,
             "x": 17511.5,
@@ -173163,7 +173567,7 @@
                 "You and your Keeper of the Flame [Melee] [Hit|Hits] grant the other [ChayulasTeachings|Flame Training]",
                 "Grants Skill: <underline>{Dreamer's Path}"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 64,
             "x": 17540.7,
@@ -173291,7 +173695,7 @@
             "stats": [
                 "Grants Skill: <underline>{Void Illusion}"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 8,
             "orbitIndex": 21,
             "x": 18128.6,
@@ -173404,7 +173808,18 @@
                         "name": "Dreamer's Wrath",
                         "pages": [
                             {
-                                "properties": [],
+                                "properties": [
+                                    {
+                                        "name": "Attack Time",
+                                        "values": [
+                                            [
+                                                "0.60s",
+                                                0
+                                            ]
+                                        ],
+                                        "displayMode": 0
+                                    }
+                                ],
                                 "description": "Use this skill to make Herald of Chayula [Consume] [Decay] to cause an explosion on a living target. It will then also cause explosions on other [Decay|Decayed] targets [Hit] by the explosions caused this way.",
                                 "stats": [
                                     "Causes Herald of Chayula to Explode on [Decay|Decayed] target",
@@ -173423,7 +173838,7 @@
             "stats": [
                 "Grants Skill: <underline>{Herald of Chayula}"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 8,
             "x": 17540.7,
@@ -173452,7 +173867,7 @@
             "stats": [
                 "4% increased [SkillSpeed|Skill Speed]"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 34,
             "x": 18404.2,
@@ -173473,7 +173888,7 @@
             "stats": [
                 "11% increased [Chaos] Damage"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 142,
             "x": 16974.2,
@@ -173495,7 +173910,7 @@
             "stats": [
                 "11% increased [Chaos] Damage"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 6,
             "orbitIndex": 20,
             "x": 17915.5,
@@ -173517,7 +173932,7 @@
                 "11% increased amount of Life [LifeLeech|Leeched]",
                 "11% increased amount of Mana [ManaLeech|Leeched]"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 6,
             "orbitIndex": 8,
             "x": 17628.5,
@@ -173538,7 +173953,7 @@
             "stats": [
                 "+7% to [Resistances|Chaos Resistance]"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 8,
             "orbitIndex": 8,
             "x": 17780.9,
@@ -173567,7 +173982,7 @@
             "stats": [
                 "4% increased [SkillSpeed|Skill Speed]"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 6,
             "orbitIndex": 12,
             "x": 17815.8,
@@ -173596,7 +174011,7 @@
             "stats": [
                 "4% increased [SkillSpeed|Skill Speed]"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 5,
             "orbitIndex": 22,
             "x": 17706.6,
@@ -173617,7 +174032,7 @@
             "stats": [
                 "4% increased [SkillSpeed|Skill Speed]"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 55,
             "x": 17981,
@@ -173638,7 +174053,7 @@
             "stats": [
                 "[Gain] 4% of Damage as Extra [Chaos] Damage"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 8,
             "orbitIndex": 16,
             "x": 18148.9,
@@ -173659,7 +174074,7 @@
             "stats": [
                 "11% increased [Chaos] Damage"
             ],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 16,
             "x": 17937.7,
@@ -173679,7 +174094,7 @@
             "ascendancyId": "Monk3",
             "isAscendancyStart": true,
             "stats": [],
-            "group": 2008,
+            "group": 2010,
             "orbit": 9,
             "orbitIndex": 24,
             "x": 18232.4,
@@ -173732,7 +174147,7 @@
             "stats": [
                 "[Attack|Attacks] using your Weapons have Added [Physical] Damage equal\nto 25% of the [Accuracy] Rating on the Weapon"
             ],
-            "group": 2009,
+            "group": 2011,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 17403,
@@ -173754,7 +174169,7 @@
                 "When you Consume a [Charges|Charge], [Trigger] Elemental Surge to gain 1 [Surge|Cold Surge]",
                 "When you Consume a [Charges|Charge], [Trigger] Elemental Surge to gain 1 [Surge|Lightning Surge]"
             ],
-            "group": 2010,
+            "group": 2012,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 17473,
@@ -173773,7 +174188,7 @@
             "stats": [
                 "4% increased [SkillSpeed|Skill Speed]"
             ],
-            "group": 2011,
+            "group": 2013,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 17635.2,
@@ -173794,7 +174209,7 @@
             "stats": [
                 "12% increased [Accuracy] Rating"
             ],
-            "group": 2012,
+            "group": 2014,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 17869.6,
@@ -173815,7 +174230,7 @@
             "stats": [
                 "12% increased [ElementalDamage|Elemental Damage]"
             ],
-            "group": 2013,
+            "group": 2015,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 17979.2,
@@ -173927,7 +174342,7 @@
                 "Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3\nExpend all Vivid Wisps to trigger Vivid Stampede when you [Attack]",
                 "Grants Skill: <underline>{Vivid Stampede}"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 4,
             "orbitIndex": 29,
             "x": 18294.9,
@@ -173951,7 +174366,7 @@
                 "Stags deal 20% more damage per leap",
                 "Stags have 20% more [Shock] [BuffMagnitude|Magnitude] per leap"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 3,
             "orbitIndex": 16,
             "x": 17725.7,
@@ -174018,7 +174433,7 @@
             "stats": [
                 "Grants Skill: <underline>{Wild Protector}"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 6,
             "orbitIndex": 34,
             "x": 18160.6,
@@ -174040,7 +174455,7 @@
             "stats": [
                 "[Companion|Companions] gain added [Attack] damage equal to 60% of your main hand Weapon's damage"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 6,
             "orbitIndex": 48,
             "x": 17288.4,
@@ -174113,7 +174528,7 @@
                 "Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3\nExpend an Owl Feather when you Dodge to trigger Primal Bounty",
                 "Grants Skill: <underline>{Primal Bounty}"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 5,
             "orbitIndex": 38,
             "x": 17900.9,
@@ -174136,7 +174551,7 @@
                 "Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more\n[Empowered|Empowerment] effect per additional Feather expended",
                 "Gain Owl Feathers 50% faster"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 5,
             "orbitIndex": 54,
             "x": 17358,
@@ -174158,7 +174573,7 @@
                 "[Rarity|Unique] Tamed Beasts have 30% increased movement speed",
                 "[Rarity|Unique] Tamed Beasts are [SpiritPossessed|Possessed] by random [AzmeriSpirit|Azmeri Spirits], changing every 20 seconds"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 6,
             "orbitIndex": 7,
             "x": 18496.2,
@@ -174180,7 +174595,7 @@
                 "2% increased [Reservation] [Efficiency] of Skills per [Idol] in your [Equipment]",
                 "-4% to all Elemental [Resistances] per non-[Idol] [Augment] in your [Equipment]"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 9,
             "orbitIndex": 10,
             "x": 18572.8,
@@ -174210,7 +174625,7 @@
                 "Vivid Stags leap towards enemies",
                 "Central [Projectile] of Owl Feather-[Empowered] Skills leaves a trail of [SoaringGround|Soaring Ground]"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 3,
             "orbitIndex": 5,
             "x": 18337.6,
@@ -174229,7 +174644,7 @@
             "stats": [
                 "2% increased Movement Speed"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 5,
             "orbitIndex": 22,
             "x": 18632.3,
@@ -174258,7 +174673,7 @@
             "stats": [
                 "2% increased Movement Speed"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 4,
             "orbitIndex": 38,
             "x": 17930.2,
@@ -174288,7 +174703,7 @@
                 "[Companion|Companions] deal 10% increased Damage",
                 "10% increased Damage while your [Companion] is in your [Presence]"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 6,
             "orbitIndex": 27,
             "x": 18608.2,
@@ -174310,7 +174725,7 @@
                 "[Companion|Companions] deal 10% increased Damage",
                 "10% increased Damage while your [Companion] is in your [Presence]"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 6,
             "orbitIndex": 41,
             "x": 17660.4,
@@ -174331,7 +174746,7 @@
             "stats": [
                 "12% increased [Projectile] Damage"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 5,
             "orbitIndex": 29,
             "x": 18391.8,
@@ -174351,7 +174766,7 @@
             "stats": [
                 "12% increased [Projectile] Damage"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 5,
             "orbitIndex": 46,
             "x": 17511.7,
@@ -174372,7 +174787,7 @@
                 "[Companion|Companions] have 10% increased Area of Effect",
                 "[Companion|Companions] have 15% increased maximum Life"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 8,
             "orbitIndex": 14,
             "x": 19026.1,
@@ -174401,7 +174816,7 @@
             "stats": [
                 "+10 to [Spirit|Spirit]"
             ],
-            "group": 2014,
+            "group": 2016,
             "orbit": 9,
             "orbitIndex": 25,
             "x": 19185.8,
@@ -174421,7 +174836,7 @@
             "ascendancyId": "Huntress2",
             "isAscendancyStart": true,
             "stats": [],
-            "group": 2014,
+            "group": 2016,
             "orbit": 8,
             "orbitIndex": 21,
             "x": 19054.3,
@@ -174481,7 +174896,7 @@
                 "[RevealWeakness|Reveal] [Weakness|Weaknesses] against [Rarity|Rare and Unique] enemies",
                 "25% more damage against enemies with an [RevealWeakness|Open Weakness]"
             ],
-            "group": 2015,
+            "group": 2017,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 18202.2,
@@ -174503,7 +174918,7 @@
             "stats": [
                 "Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]\nGain additional [Critical|Critical Hit] Chance equal to 25% of excess chance to [Hit] with [Attack|Attacks]"
             ],
-            "group": 2016,
+            "group": 2018,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 18386,
@@ -174608,7 +175023,7 @@
                 "When you Consume a [Charges|Charge], [Trigger] Elemental Surge to gain 1 [Surge|Lightning Surge]",
                 "Grants Skill: <underline>{Elemental Surge}"
             ],
-            "group": 2017,
+            "group": 2019,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 18536.8,
@@ -174629,7 +175044,7 @@
             "stats": [
                 "12% increased [Accuracy] Rating"
             ],
-            "group": 2018,
+            "group": 2020,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 18743,
@@ -174650,7 +175065,7 @@
             "stats": [
                 "4% increased [SkillSpeed|Skill Speed]"
             ],
-            "group": 2019,
+            "group": 2021,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 18769.2,
@@ -174671,7 +175086,7 @@
             "stats": [
                 "12% increased [ElementalDamage|Elemental Damage]"
             ],
-            "group": 2020,
+            "group": 2022,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 18846.7,
@@ -174691,7 +175106,7 @@
             "ascendancyId": "Huntress1",
             "isAscendancyStart": true,
             "stats": [],
-            "group": 2021,
+            "group": 2023,
             "orbit": 6,
             "orbitIndex": 27,
             "x": 19517,
@@ -174731,7 +175146,7 @@
             "stats": [
                 "12% increased amount of Life [LifeLeech|Leeched]"
             ],
-            "group": 2022,
+            "group": 2024,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 19245.4,
@@ -174761,7 +175176,7 @@
             "stats": [
                 "25% increased bonuses gained from Equipped Rings and Amulets"
             ],
-            "group": 2023,
+            "group": 2025,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 19301.1,
@@ -174781,7 +175196,7 @@
             "stats": [
                 "[LifeLeech|Life Leech] recovers based on your [ElementalDamage|Elemental] damage as well as [Physical] damage"
             ],
-            "group": 2024,
+            "group": 2026,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 19423,
@@ -174802,7 +175217,7 @@
                 "[Evasion] Rating from Equipped Helmet, Gloves and Boots is doubled",
                 "[Evasion] Rating from Equipped Body Armour is halved"
             ],
-            "group": 2025,
+            "group": 2027,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 19517,
@@ -174821,7 +175236,7 @@
             "stats": [
                 "20% increased [Evasion|Evasion Rating]"
             ],
-            "group": 2026,
+            "group": 2028,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 19517,
@@ -174843,7 +175258,7 @@
             "stats": [
                 "Life [Flask|Flasks] also recover Mana\nMana [Flask|Flasks] also recover Life"
             ],
-            "group": 2027,
+            "group": 2029,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 19610.8,
@@ -174862,7 +175277,7 @@
             "stats": [
                 "3% increased [Attributes]"
             ],
-            "group": 2028,
+            "group": 2030,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 19683.7,
@@ -174896,7 +175311,7 @@
             "stats": [
                 "20% increased Life and Mana Recovery from [Flask|Flasks]"
             ],
-            "group": 2029,
+            "group": 2031,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 19778.6,
@@ -174926,7 +175341,7 @@
             "stats": [
                 "+1 Ring Slot"
             ],
-            "group": 2030,
+            "group": 2032,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 20236,
@@ -174964,7 +175379,7 @@
             "stats": [
                 "Can instead consume 20% of maximum Mana to trigger [Charm|Charms] with insufficient charges"
             ],
-            "group": 2031,
+            "group": 2033,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 20731.9,
@@ -174986,7 +175401,7 @@
                 "Immune to [CorruptedBlood|Corrupted Blood]",
                 "10% increased Life Recovery rate per 5% missing Unreserved Life"
             ],
-            "group": 2032,
+            "group": 2034,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 20951.5,
@@ -175005,7 +175420,7 @@
             "stats": [
                 "-20% to all [ElementalDamage|Elemental] [Resistances]"
             ],
-            "group": 2033,
+            "group": 2035,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 20967,
@@ -175025,7 +175440,7 @@
             "stats": [
                 "25% reduced [Spirit]"
             ],
-            "group": 2034,
+            "group": 2036,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 20967,
@@ -175045,7 +175460,7 @@
             "stats": [
                 "30% reduced maximum Mana"
             ],
-            "group": 2035,
+            "group": 2037,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 20967,
@@ -175065,7 +175480,7 @@
             "stats": [
                 "15% increased [Charm] Charges gained"
             ],
-            "group": 2036,
+            "group": 2038,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21033.7,
@@ -175166,7 +175581,7 @@
             "stats": [
                 "Grants Skill: <underline>{Queen's Procession}"
             ],
-            "group": 2037,
+            "group": 2039,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21042.4,
@@ -175184,7 +175599,7 @@
             "ascendancyId": "Huntress3",
             "isAscendancyStart": true,
             "stats": [],
-            "group": 2038,
+            "group": 2040,
             "orbit": 6,
             "orbitIndex": 27,
             "x": 21698.9,
@@ -175251,7 +175666,7 @@
                 "+1 [Charm] Slot",
                 "20% more [Charm] Charges gained"
             ],
-            "group": 2039,
+            "group": 2041,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21267.8,
@@ -175271,7 +175686,7 @@
             "stats": [
                 "3% increased Movement Speed"
             ],
-            "group": 2040,
+            "group": 2042,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21304,
@@ -175300,7 +175715,7 @@
             "stats": [
                 "10% increased Life Recovery rate"
             ],
-            "group": 2041,
+            "group": 2043,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21311.1,
@@ -175385,7 +175800,7 @@
                 "15% more Damage against Enemies affected by Blood Boils",
                 "Grants Skill: <underline>{Blood Boil}"
             ],
-            "group": 2042,
+            "group": 2044,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21360,
@@ -175404,7 +175819,7 @@
             "stats": [
                 "15% increased [Charm] Charges gained"
             ],
-            "group": 2043,
+            "group": 2045,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21491.7,
@@ -175495,7 +175910,7 @@
             "stats": [
                 "Grants Skill: <underline>{Ritual Sacrifice}"
             ],
-            "group": 2044,
+            "group": 2046,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21533.2,
@@ -175524,7 +175939,7 @@
             "stats": [
                 "3% increased Movement Speed"
             ],
-            "group": 2045,
+            "group": 2047,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21668.5,
@@ -175553,7 +175968,7 @@
             "stats": [
                 "15% increased [Physical] Damage"
             ],
-            "group": 2046,
+            "group": 2048,
             "orbit": 0,
             "orbitIndex": 0,
             "x": 21814.3,
@@ -178326,7 +178741,7 @@
                 "identified": true,
                 "properties": [
                     {
-                        "name": "[Attack], [Trigger], [Melee], [Sustained], [DurationSkill|Duration]",
+                        "name": "[Attack], [Trigger], [Melee], [AoESkill|AoE], [Sustained], [DurationSkill|Duration]",
                         "values": [],
                         "displayMode": 0
                     },
@@ -178606,7 +179021,7 @@
                 "identified": true,
                 "properties": [
                     {
-                        "name": "[Attack], [Trigger], [AoESkill|AoE], [Fire], [DurationSkill|Duration]",
+                        "name": "[Attack], [Trigger], [Melee], [AoESkill|AoE], [Fire], [DurationSkill|Duration]",
                         "values": [],
                         "displayMode": 0
                     },
@@ -178813,7 +179228,7 @@
                         "type": 96
                     }
                 ],
-                "secDescrText": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. [Projectile|Projectiles] that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
+                "secDescrText": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Non-[Return|Returning] [Projectile|Projectiles] that touch the Tempest are copied and [Trigger] a burst of ice at the end of their flight. [Slam|Slamming] the Tempest [Trigger|Triggers] bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
                 "gemTabs": [
                     {
                         "name": "Tempest of the Snowy Peaks",
@@ -178965,7 +179380,7 @@
                                     }
                                 ],
                                 "stats": [
-                                    "[Limit] 5 Living Conduits",
+                                    "[Limit] 8 Living Conduits",
                                     "Living Conduit duration is 30 seconds",
                                     "Living Conduits disperse after 3 Bolts"
                                 ],
@@ -179823,7 +180238,7 @@
                             {
                                 "stats": [
                                     "11 to 21 base [Physical] Damage",
-                                    "Inflicts [Bleeding|Bleeding] on [Hit]",
+                                    "Inflicts [Bleeding|Bleeding]",
                                     "Consumes 5 Charges from your Mana [Flask]",
                                     "Explosion radius is 1.8 metres",
                                     "[Aggravate] [Bleeding] on [Hit]"
@@ -179840,32 +180255,6 @@
             },
             "stats": [
                 "Grants Skill: <underline>{Bleeding Concoction}"
-            ]
-        },
-        "12795": {
-            "id": "AscendancyRanger3Notable8_1",
-            "skill": 12795,
-            "name": "Path of the Sorceress",
-            "icon": "Art/2DArt/SkillIcons/passives/PathFinder/PathfinderPathoftheSorceress.png",
-            "isNotable": true,
-            "ascendancyId": "Ranger3",
-            "grantedPassivePoints": 4,
-            "stats": [
-                "Can Allocate Passive Skills from the Sorceress's starting point",
-                "Grants 4 Passive Skill Points"
-            ]
-        },
-        "57253": {
-            "id": "AscendancyRanger3Notable8_3",
-            "skill": 57253,
-            "name": "Path of the Warrior",
-            "icon": "Art/2DArt/SkillIcons/passives/PathFinder/PathfinderPathoftheWarrior.png",
-            "isNotable": true,
-            "ascendancyId": "Ranger3",
-            "grantedPassivePoints": 4,
-            "stats": [
-                "Can Allocate Passive Skills from the Warrior's starting point",
-                "Grants 4 Passive Skill Points"
             ]
         },
         "60556": {
@@ -181520,6 +181909,163 @@
             "flavourText": [
                 "Cadigan's sentinels scoured Wraeclast, turning its monsters against one another,",
                 "until the King discovered runes for his creations to empower him instead."
+            ]
+        },
+        "59392": {
+            "id": "QuestFlagRewardPassiveMedallionSerpentActive____",
+            "skill": 59392,
+            "name": "Kabala Clan Relic",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "+1 [Charm] Slot",
+                "30% increased [Charm] Charges gained"
+            ]
+        },
+        "53229": {
+            "id": "QuestFlagRewardPassiveMedallionHyenaActive",
+            "skill": 53229,
+            "name": "Sun Clan Relic",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "30% increased [Charm] Effect Duration",
+                "+1 [Charm] Slot"
+            ]
+        },
+        "51539": {
+            "id": "QuestFlagRewardPassiveSnakeLadyPotionUsed1",
+            "skill": 51539,
+            "name": "Venom Draught of Stone",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "25% increased [StunThreshold|Stun Threshold]"
+            ]
+        },
+        "1322": {
+            "id": "QuestFlagRewardPassiveSnakeLadyPotionUsed2",
+            "skill": 1322,
+            "name": "Venom Draught of the Veil",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "30% increased [AilmentThreshold|Elemental Ailment Threshold]"
+            ]
+        },
+        "23584": {
+            "id": "QuestFlagRewardPassiveSnakeLadyPotionUsed3",
+            "skill": 23584,
+            "name": "Venom Draught of Clarity",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "25% increased Mana Regeneration Rate"
+            ]
+        },
+        "27836": {
+            "id": "QuestFlagRewardPassiveTattoo1Used",
+            "skill": 27836,
+            "name": "Dexterity Tattoo of Tawhoa",
+            "icon": "",
+            "grantedDexterity": 5,
+            "isFree": true,
+            "stats": [
+                "+5 to [Dexterity|Dexterity]"
+            ]
+        },
+        "24890": {
+            "id": "QuestFlagRewardPassiveTattoo1_2Used",
+            "skill": 24890,
+            "name": "Lightning Tattoo of Tawhoa",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "+5% to [Resistances|Lightning Resistance]"
+            ]
+        },
+        "29191": {
+            "id": "QuestFlagRewardPassiveTattoo2Used",
+            "skill": 29191,
+            "name": "Intelligence Tattoo of Tasalio",
+            "icon": "",
+            "grantedIntelligence": 5,
+            "isFree": true,
+            "stats": [
+                "+5 to [Intelligence|Intelligence]"
+            ]
+        },
+        "37405": {
+            "id": "QuestFlagRewardPassiveTattoo2_2Used",
+            "skill": 37405,
+            "name": "Cold Tattoo of Tasalio",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "+5% to [Resistances|Cold Resistance]"
+            ]
+        },
+        "28411": {
+            "id": "QuestFlagRewardPassiveTattoo3Used",
+            "skill": 28411,
+            "name": "Strength Tattoo of Ngamahu",
+            "icon": "",
+            "grantedStrength": 5,
+            "isFree": true,
+            "stats": [
+                "+5 to [Strength|Strength]"
+            ]
+        },
+        "47471": {
+            "id": "QuestFlagRewardPassiveTattoo3_2Used_",
+            "skill": 47471,
+            "name": "Fire Tattoo of Ngamahu",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "+5% to [Resistances|Fire Resistance]"
+            ]
+        },
+        "37114": {
+            "id": "QuestFlagRewardPassiveJusticeScaleActive1_",
+            "skill": 37114,
+            "name": "Goddess of Justice",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "30% increased Life Recovery from [Flask|Flasks]"
+            ]
+        },
+        "57480": {
+            "id": "QuestFlagRewardPassiveJusticeScaleActive2",
+            "skill": 57480,
+            "name": "Goddess of Justice",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "30% increased Mana Recovery from [Flask|Flasks]"
+            ]
+        },
+        "53541": {
+            "id": "QuestFlagRewardPassiveAct4KaomTotemUsed",
+            "skill": 53541,
+            "name": "Kaom's Lesson",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "30% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]"
+            ]
+        },
+        "28333": {
+            "id": "QuestFlagRewardPassiveAct4RakiataTotemUsed",
+            "skill": 28333,
+            "name": "Rakiata's Lesson",
+            "icon": "",
+            "isFree": true,
+            "stats": [
+                "+15% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]",
+                "Gain [Deflect|Deflection Rating] equal to 12% of [Evasion|Evasion Rating]",
+                "12% [FasterESRechargeStart|faster start of Energy Shield Recharge]"
             ]
         }
     },
